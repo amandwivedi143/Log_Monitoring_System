@@ -123,24 +123,54 @@ flowchart LR
 
 ```text
 Log_Monitoring_System/
+│
 ├── ai-analyser/
 │   ├── Dockerfile
+│   │   └── Docker container definition for the Spring Boot backend
 │   ├── pom.xml
+│   │   └── Maven project configuration and dependencies
 │   └── src/main/java/com/logmonitor/
 │       ├── AiAnalyserApplication.java
+│       │   └── Spring Boot application entry point
 │       ├── GroqAnalyser.java
+│       │   └── AI-powered log analysis using Groq/OpenAI-compatible APIs
 │       ├── LogController.java
+│       │   └── REST API endpoints for health checks, logs, and AI analysis
 │       ├── LogFetcher.java
+│       │   └── Retrieves suspicious Linux logs from Loki
 │       ├── LogMonitorScheduler.java
+│       │   └── Scheduled task for periodic log analysis
 │       └── SlackNotifier.java
+│           └── Sends alerts and notifications to Slack channels
+│
 ├── frontend/
 │   ├── package.json
-│   └── src/App.js
-├── docs/assets/
-│   └── README screenshots
+│   │   └── React application dependencies and scripts
+│   └── src/
+│       ├── App.js
+│       │   └── Main dashboard component
+│       ├── components/
+│       │   └── Reusable UI components
+│       ├── services/
+│       │   └── API communication layer
+│       ├── styles/
+│       │   └── CSS and dashboard styling files
+│       └── utils/
+│           └── Helper functions and log-processing utilities
+│
+├── docs/
+│   └── assets/
+│       └── Screenshots and documentation images
+│
 ├── docker-compose.yml
+│   └── Multi-container deployment configuration
+│
 ├── promtail-config.yml
+│   └── Promtail configuration for Linux log collection
+│
 └── README.md
+└── Project documentation, setup instructions, and usage guide
+
 ```
 
 ## Backend API
